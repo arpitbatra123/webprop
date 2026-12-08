@@ -32,7 +32,9 @@ main > header h1 {
   margin: 0 0.5rem;
 }
 
+// Full column width, so it lines up with blockquotes below it
 .post-age-warning {
+  align-self: stretch;
   margin-top: 1.25rem;
   padding: 0.15rem 0 0.15rem 1rem;
   border-left: 2px solid $color-border;
@@ -85,6 +87,11 @@ blockquote {
   margin: 1.5rem 0;
   padding: 0.15rem 0 0.15rem 1rem;
   border-left: 2px solid $color-border;
+}
+
+// Paragraphs keep a top margin, which would leave a gap above the quote's text
+blockquote > :first-child {
+  margin-top: 0;
 }
 
 video {

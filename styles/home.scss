@@ -21,12 +21,16 @@ main {
 
 // Left-aligned next to the photo, centred under it on phones
 .about {
+  // Capped so the photo and text centre as a pair
+  max-width: 30rem;
   text-align: left;
 }
 
 .profile {
   width: 100%;
   max-width: 16rem;
+  // Browsers give figures 40px side margins, which would push the photo off-centre
+  margin: 0;
 }
 
 .profile img {
