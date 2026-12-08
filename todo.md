@@ -91,7 +91,8 @@ Tried on 2026-09-29, then reverted for review.
   - Done: muted, left-aligned with the text, above the footer.
 - [x] Home: icon row is off-centre (`.links` is 200px with `justify-content: flex-end`); drop the inline `style="color:#000"` on icons.
 - [ ] Home: centred four-line bio is hard to read; left-align it next to the photo on desktop.
-- [ ] Links: "many things. " and "Documentation Engineer." include the trailing space and full stop inside the link. Add `text-underline-offset: 0.2em` and a thinner underline.
+- [x] Links: "many things. " and "Documentation Engineer." include the trailing space and full stop inside the link. Add `text-underline-offset: 0.2em` and a thinner underline.
+  - Done: full stops moved outside the links. Text links get a 1px underline 0.2em below the text.
 - [ ] Blog list: 12px grey dates are too small. Try dates on the left in tabular numbers, or group by year.
 - [x] Colours: `_variables.scss` defines three colours, but the stylesheets hard-code `#464444`, `brown`, `#6f6c66` and `#425043`. Move to CSS variables, which also makes dark mode easy.
   - Partly done: two tones, `$color-ink` (text, home icons) and `$color-muted` (dates, post header line, home caption). `brown`, `#464444` and `$color-primary` are gone. `#425043` and the other Best of 22 colours remain, still Sass variables rather than CSS custom properties.
