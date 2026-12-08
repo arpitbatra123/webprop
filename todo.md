@@ -97,7 +97,8 @@ Tried on 2026-09-29, then reverted for review.
   - Dark mode done: colours are CSS variables with a dark set, and a header switch cycles auto, light and dark (auto follows the system). Code blocks use github-light-default and github-dark-default.
 - [x] Fonts: trim Satoshi to the ~3 weights used, trim IBM Plex on Best of 22, and remove the unused Inter files in `assets/fonts`.
   - Satoshi is down to 400 and 700 with italics, and Inter is gone. IBM Plex on Best of 22 is untouched.
-- [ ] Inline code has no styling.
+- [x] Inline code has no styling.
+  - Done: thin border like the code blocks, monospace at 0.875em.
 - [ ] Dates: "Jul 10, 2020" with a comma, and ISO `datetime` on `<time>` (it currently repeats the display text).
 - [x] Structure: move the repeated `<head>` into a shared `base.liquid` layout and a shared base stylesheet.
   - Done: every page uses `base.liquid`, and shared styles live in `_base.scss`.
