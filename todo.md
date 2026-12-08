@@ -108,7 +108,8 @@ Tried on 2026-09-29, then reverted for review.
   - Done: posts show "Jul 10, 2020" (no leading zero). The blog list uses <time> with an ISO datetime too.
 - [x] Structure: move the repeated `<head>` into a shared `base.liquid` layout and a shared base stylesheet.
   - Done: every page uses `base.liquid`, and shared styles live in `_base.scss`.
-- [ ] Fix the Sass `mixed-decls` deprecation warnings in `bestof22.scss`.
+- [x] Fix the Sass `mixed-decls` deprecation warnings in `bestof22.scss`.
+  - Nothing to fix: Sass 1.92 made the new order the default and dropped the warning. The 1.105 build is clean.
 
 ## Done
 
