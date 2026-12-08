@@ -86,7 +86,8 @@ Tried on 2026-09-29, then reverted for review.
   - Done: big name (links home) with a small centred link row under it on every page except Best of 22. The "Arpit Batra's Blog" line is gone. Add Projects once `/projects/` exists.
 - [x] Footer: reference sites (overreacted.io, paco.me, manuelmoreale.com) keep footers in the text column, with no divider, small muted text, and no repeated nav links. Something like "© 2026 Arpit Batra · RSS". Don't set font-size on the footer itself, or its `ch` width shrinks and it stops lining up. Centre it on home and 404.
   - Done differently: the shared footer is the casual links row (Instagram, YouTube, Goodreads, RSS), small and muted, in the text column. No copyright line.
-- [ ] Callouts: the "old post" note (thin light bar) and blockquotes (thick black bar) clash when stacked, as on the box-sizing post. Give them one style. Grey quote text may be too faint for TLDRs.
+- [x] Callouts: the "old post" note (thin light bar) and blockquotes (thick black bar) clash when stacked, as on the box-sizing post. Give them one style. Grey quote text may be too faint for TLDRs.
+  - Done: blockquotes use the note's thin 2px bar and indent, in full ink. The note stays small, muted and italic.
 - [x] Consider a "← All posts" link at the end of each post.
   - Done: muted, left-aligned with the text, above the footer.
 - [x] Home: icon row is off-centre (`.links` is 200px with `justify-content: flex-end`); drop the inline `style="color:#000"` on icons.

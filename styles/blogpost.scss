@@ -76,11 +76,11 @@ main ol {
   margin: 1em;
 }
 
-// Improve this later
+// Same thin bar as the old-post note, in full ink so TLDRs stay readable
 blockquote {
-  margin: 16px 0;
-  padding: 0 1em;
-  border-left: 0.25em solid;
+  margin: 1.5rem 0;
+  padding: 0.15rem 0 0.15rem 1rem;
+  border-left: 2px solid $color-border;
 }
 
 video {
