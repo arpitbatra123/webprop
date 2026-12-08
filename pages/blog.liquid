@@ -14,9 +14,7 @@ description: "Posts by Arpit Batra"
       <span class="post-title">
         <a href="{{ post.data.externalLink | default: post.url }}">{{ post.data.title }}</a>
       </span>
-      <div class="post-date">
-        {{ post.date | date: "%b %Y" }}
-      </div>
+      <time class="post-date" datetime="{{ post.date | date: "%Y-%m-%d" }}">{{ post.date | date: "%b %Y" }}</time>
     </li>
     {% endfor %}
   </ul>

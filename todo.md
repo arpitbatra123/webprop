@@ -99,7 +99,8 @@ Tried on 2026-09-29, then reverted for review.
   - Satoshi is down to 400 and 700 with italics, and Inter is gone. IBM Plex on Best of 22 is untouched.
 - [x] Inline code has no styling.
   - Done: thin border like the code blocks, monospace at 0.875em.
-- [ ] Dates: "Jul 10, 2020" with a comma, and ISO `datetime` on `<time>` (it currently repeats the display text).
+- [x] Dates: "Jul 10, 2020" with a comma, and ISO `datetime` on `<time>` (it currently repeats the display text).
+  - Done: posts show "Jul 10, 2020" (no leading zero). The blog list uses <time> with an ISO datetime too.
 - [x] Structure: move the repeated `<head>` into a shared `base.liquid` layout and a shared base stylesheet.
   - Done: every page uses `base.liquid`, and shared styles live in `_base.scss`.
 - [ ] Fix the Sass `mixed-decls` deprecation warnings in `bestof22.scss`.
