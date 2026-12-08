@@ -47,7 +47,7 @@ Don't: stuff the name into headings, buy links, or request removal of the other 
 
 ## Pages and content
 
-- [ ] `/projects/` hub, linked from the nav
+- [x] `/projects/` hub, linked from the nav
   - Hub built: /projects/ in the nav, list in `_data/projects.json` (Creative, Developer tools, Early projects), one-liners from my GitHub descriptions. Best of 22 moved here from the blog list; /posts/best-of-2022/ redirects to /bestof22/. Still to do: the case-study pages below.
   - [ ] Google Tasks MCP server (also pin on GitHub): what it does, setup, architecture, limitations, repo
   - [ ] Eleventy template: design and accessibility choices, demo, repo
@@ -60,7 +60,7 @@ Don't: stuff the name into headings, buy links, or request removal of the other 
 - [ ] Write the "rue" blog post
 - [ ] Link to external articles (my writing published elsewhere), alongside the blog posts
 - [ ] AI on the site: MCP, chat. Refs: https://j.cv/, https://j.cv/craft-code-art/
-- [ ] Link other creative projects - lands upon, inspo etc.
+- [x] Link other creative projects - lands upon, inspo etc.
 
 ## Design
 
@@ -75,7 +75,8 @@ Don't: stuff the name into headings, buy links, or request removal of the other 
 
 Tried on 2026-09-29, then reverted for review.
 
-- [ ] Hindi font: Satoshi has no Devanagari, so Hindi posts and titles fall back to a system font. Add Mukta (or Noto Sans Devanagari) after Satoshi in the font stack. Google Fonts' unicode-range means it only downloads on pages with Hindi.
+- [x] Hindi font: Satoshi has no Devanagari, so Hindi posts and titles fall back to a system font. Add Mukta (or Noto Sans Devanagari) after Satoshi in the font stack. Google Fonts' unicode-range means it only downloads on pages with Hindi.
+  - Done: Mukta 400 and 700 (Devanagari subset), self-hosted next to Satoshi, with unicode-range so only pages with Hindi download it.
 - [ ] Post readability: body text is 16px / 1.5. Try 18px / 1.65. The mobile `max-width: 30ch` on `main` does nothing useful; use 1rem side padding instead (posts and blog list).
   - Padding fix done for posts and the blog list. Font size still to try.
 - [x] Navigation: the blog list has no link home, home only reaches the blog via "Read on", and footers are empty. Add a shared nav (name → home, Blog, RSS) on blog, posts and 404.
@@ -94,7 +95,8 @@ Tried on 2026-09-29, then reverted for review.
 - [x] Colours: `_variables.scss` defines three colours, but the stylesheets hard-code `#464444`, `brown`, `#6f6c66` and `#425043`. Move to CSS variables, which also makes dark mode easy.
   - Partly done: two tones, `$color-ink` (text, home icons) and `$color-muted` (dates, post header line, home caption). `brown`, `#464444` and `$color-primary` are gone. `#425043` and the other Best of 22 colours remain, still Sass variables rather than CSS custom properties.
   - Dark mode done: colours are CSS variables with a dark set, and a header switch cycles auto, light and dark (auto follows the system). Code blocks use github-light-default and github-dark-default.
-- [ ] Fonts: trim Satoshi to the ~3 weights used, trim IBM Plex on Best of 22, and remove the unused Inter files in `assets/fonts`.
+- [x] Fonts: trim Satoshi to the ~3 weights used, trim IBM Plex on Best of 22, and remove the unused Inter files in `assets/fonts`.
+  - Satoshi is down to 400 and 700 with italics, and Inter is gone. IBM Plex on Best of 22 is untouched.
 - [ ] Inline code has no styling.
 - [ ] Dates: "Jul 10, 2020" with a comma, and ISO `datetime` on `<time>` (it currently repeats the display text).
 - [x] Structure: move the repeated `<head>` into a shared `base.liquid` layout and a shared base stylesheet.
