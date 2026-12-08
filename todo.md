@@ -43,6 +43,7 @@ Don't: stuff the name into headings, buy links, or request removal of the other 
   - https://news.ycombinator.com/user?id=arpitbatra123 (still says "product engineer")
   - https://www.storyblok.com/authors/arpit-batra
 - [ ] Link back to the site wherever profiles are editable. Don't add addresses, email, photos or personal details for SEO.
+  - Checked 2026-12-08: GitHub's website field is `arpit.tk?ref=github` (redirects, but should be arpit.si) and the bio is "Keep Moving Forward". HN says "Product Engineer | https://arpit.tk". The Storyblok author bio already tells the front-end → docs story but doesn't link the site. No project README links the site.
 - [ ] Update the resume (check whether to link it from the site)
 
 ## Pages and content
@@ -50,6 +51,7 @@ Don't: stuff the name into headings, buy links, or request removal of the other 
 - [x] `/projects/` hub, linked from the nav
   - Hub built: /projects/ in the nav, list in `_data/projects.json` (Creative, Developer tools, Early projects), one-liners from my GitHub descriptions. Best of 22 moved here from the blog list; /posts/best-of-2022/ redirects to /bestof22/. Still to do: the case-study pages below.
   - [ ] Google Tasks MCP server (also pin on GitHub): what it does, setup, architecture, limitations, repo
+    - Pinned on GitHub (checked 2026-12-08). The page is still to write.
   - [ ] Eleventy template: design and accessibility choices, demo, repo
   - [ ] A docs or AI workflow that's publishable, without work-confidential details
   - [ ] Each page: concrete outcome, screenshots or code samples, dates, byline linking home. No thin posts written only to rank.
@@ -66,7 +68,7 @@ Don't: stuff the name into headings, buy links, or request removal of the other 
 
 - [x] Look at the A24 site for inspiration
 - [x] Study typography and image caption design on [robinrendle.com](https://robinrendle.com/photos/2025/golden-gate-2/)
-- [ ] Review [Mrinal's travel site](https://wowitsmrinal.github.io/travel/) for ideas for arpit.tk or lands upon: info structure and navigation, map or trip-timeline patterns, visual ideas, one idea worth testing
+- [x] Review [Mrinal's travel site](https://wowitsmrinal.github.io/travel/) for ideas for arpit.tk or lands upon: info structure and navigation, map or trip-timeline patterns, visual ideas, one idea worth testing
   - Parked: it's a travel site in its own right, so it belongs with a separate travel project, not arpit.tk.
 - [x] Social links: mail, GitHub, feed, Goodreads
   - Text links. Header: Blog, GitHub, LinkedIn, Email. Footer: Instagram, YouTube, Goodreads, RSS. The homepage icon row is gone.
