@@ -38,6 +38,21 @@ main > header h1 {
   line-height: 1.6;
 }
 
+// Back to the blog list, after the post
+.post-back {
+  margin-top: 3rem;
+}
+
+.post-back a {
+  color: $color-muted;
+  text-decoration: none;
+}
+
+.post-back a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 // On small screens the title sits left, with the text
 @media (max-width: $breakpoint-md) {
   main {

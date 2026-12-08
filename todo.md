@@ -87,7 +87,8 @@ Tried on 2026-09-29, then reverted for review.
 - [x] Footer: reference sites (overreacted.io, paco.me, manuelmoreale.com) keep footers in the text column, with no divider, small muted text, and no repeated nav links. Something like "© 2026 Arpit Batra · RSS". Don't set font-size on the footer itself, or its `ch` width shrinks and it stops lining up. Centre it on home and 404.
   - Done differently: the shared footer is the casual links row (Instagram, YouTube, Goodreads, RSS), small and muted, in the text column. No copyright line.
 - [ ] Callouts: the "old post" note (thin light bar) and blockquotes (thick black bar) clash when stacked, as on the box-sizing post. Give them one style. Grey quote text may be too faint for TLDRs.
-- [ ] Consider a "← All posts" link at the end of each post.
+- [x] Consider a "← All posts" link at the end of each post.
+  - Done: muted, left-aligned with the text, above the footer.
 - [x] Home: icon row is off-centre (`.links` is 200px with `justify-content: flex-end`); drop the inline `style="color:#000"` on icons.
 - [ ] Home: centred four-line bio is hard to read; left-align it next to the photo on desktop.
 - [ ] Links: "many things. " and "Documentation Engineer." include the trailing space and full stop inside the link. Add `text-underline-offset: 0.2em` and a thinner underline.
