@@ -8,14 +8,26 @@ description: "Posts by Arpit Batra"
 
 <main id="main">
   <h1 class="visually-hidden">Blog</h1>
-  <ul class="posts">
-    {% for post in collections.posts reversed %}
-    <li class="post">
-      <span class="post-title">
-        <a href="{{ post.data.externalLink | default: post.url }}">{{ post.data.title }}</a>
-      </span>
-      <time class="post-date" datetime="{{ post.date | date: "%Y-%m-%d" }}">{{ post.date | date: "%b %Y" }}</time>
-    </li>
-    {% endfor %}
-  </ul>
+  {%- assign current_year = "" %}
+  {%- for post in collections.posts reversed %}
+  {%- assign year = post.date | date: "%Y" %}
+  {%- if year != current_year %}
+  {%- unless forloop.first %}
+    </ul>
+  </section>
+  {%- endunless %}
+  <section>
+    <h2>{{ year }}</h2>
+    <ul class="posts">
+  {%- assign current_year = year %}
+  {%- endif %}
+      <li class="post">
+        <a class="post-title" href="{{ post.data.externalLink | default: post.url }}">{{ post.data.title }}</a>
+        <time class="post-date" datetime="{{ post.date | date: "%Y-%m-%d" }}">{{ post.date | date: "%b %-d" }}</time>
+      </li>
+  {%- if forloop.last %}
+    </ul>
+  </section>
+  {%- endif %}
+  {%- endfor %}
 </main>
