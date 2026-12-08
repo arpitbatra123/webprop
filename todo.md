@@ -77,8 +77,8 @@ Tried on 2026-09-29, then reverted for review.
 
 - [x] Hindi font: Satoshi has no Devanagari, so Hindi posts and titles fall back to a system font. Add Mukta (or Noto Sans Devanagari) after Satoshi in the font stack. Google Fonts' unicode-range means it only downloads on pages with Hindi.
   - Done: Mukta 400 and 700 (Devanagari subset), self-hosted next to Satoshi, with unicode-range so only pages with Hindi download it.
-- [ ] Post readability: body text is 16px / 1.5. Try 18px / 1.65. The mobile `max-width: 30ch` on `main` does nothing useful; use 1rem side padding instead (posts and blog list).
-  - Padding fix done for posts and the blog list. Font size still to try.
+- [x] Post readability: body text is 16px / 1.5. Try 18px / 1.65. The mobile `max-width: 30ch` on `main` does nothing useful; use 1rem side padding instead (posts and blog list).
+  - Padding fix done for posts and the blog list. Posts now use 17px / 1.6, about 70 characters a line on desktop. 18px felt too big with Satoshi.
 - [x] Navigation: the blog list has no link home, home only reaches the blog via "Read on", and footers are empty. Add a shared nav (name → home, Blog, RSS) on blog, posts and 404.
   - The nav must line up with the text column (`max-width: calc(60ch + 2rem)` with 1rem padding). A wider nav looks off.
   - The nav's "Arpit Batra" link home is easy to miss. Consider making the footer name link home too, or adding an explicit Home link.

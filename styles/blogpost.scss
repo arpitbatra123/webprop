@@ -3,8 +3,11 @@
 @use "variables" as *;
 @use "base";
 
+// 17px text for reading. The width stays in rem, so lines are ~70 characters.
 main {
   max-width: $width-text;
+  font-size: 1.0625rem;
+  line-height: 1.6;
 }
 
 // Title, date and the old-post note, centred
@@ -22,6 +25,7 @@ main > header h1 {
 .post-meta {
   display: flex;
   color: $color-muted;
+  font-size: 1rem;
 }
 
 .date-spacer {
